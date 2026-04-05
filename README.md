@@ -11,7 +11,6 @@
 💻 Software Developer with 3+ years of experience <br />
 ⚡ Specialized in building scalable and high-performance web applications <br />
 🧠 Strong focus on clean architecture & maintainable code <br />
-📍 Ahmedabad, India
 
 ---
 
